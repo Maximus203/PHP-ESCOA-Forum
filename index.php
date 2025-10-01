@@ -1,5 +1,11 @@
 <?php
 session_start();
+
+// TODO: Crée une page de profil pour l'utilisateur connecté
+// Cette page doit afficher les informations de l'utilisateur
+// et permettre de modifier ses informations.
+
+
 ?>
 
 <!DOCTYPE html>
